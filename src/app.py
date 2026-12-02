@@ -72,6 +72,11 @@ for label in ["1. Dataset Overview", "2. Data Cleaning", "3. Exploratory Data An
 
 st.title("Loan Approval Prediction: AI-Assisted Data Science Report")
 st.write("Research question: which borrower characteristics most strongly predict loan approval outcomes?")
+st.markdown(" Kaggle Dataset Overview: " \
+"This dataset contains 30,000 loan application records designed for credit risk analytics, loan approval prediction, financial modeling, and machine learning applications. " \
+"The dataset includes applicant demographics, income details, employment information, credit history, banking behavior, loan request details, collateral indicators, risk scores, and final approval outcomes. " \
+"The structure and feature relationships are designed to reflect common patterns observed in lending workflows, credit scoring systems, and financial decision-making processes. "\
+"https://www.kaggle.com/datasets/mmumairkhattak/loan-approval-dataset-2026-credit-risk-and-bank-a")
 
 
 @st.cache_data
